@@ -1,0 +1,78 @@
+# =========================
+# CMake 构建目录
+# =========================
+build/
+cmake-build-*/
+out/
+
+# CMake 自动生成文件
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+compile_commands.json
+
+# 如果 Makefile 是 CMake 自动生成的，可以忽略
+Makefile
+
+# =========================
+# C/C++ 编译产物
+# =========================
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# 可执行文件
+*.exe
+*.out
+*.app
+
+# 调试信息和分析文件
+*.d
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# =========================
+# IDE / 编辑器
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# =========================
+# 调试器和系统文件
+# =========================
+core
+core.*
+vgcore.*
+.DS_Store
+Thumbs.db
+
+# =========================
+# 日志和临时文件
+# =========================
+*.log
+*.tmp
+*.temp
+.cache/
+
+# =========================
+# 本地环境配置
+# =========================
+.env
+.env.*
+!.env.example
